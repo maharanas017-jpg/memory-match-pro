@@ -1,0 +1,6 @@
+{
+  "name": "Memory Match Pro",
+  "description": "A colorful memory matching game with privacy policy and about screens.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
